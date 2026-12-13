@@ -33,7 +33,15 @@ const PWA_ICON_URL = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIA
 // ===== SOUND EFFECTS (Web Audio API - أصوات مولدة برمجيًا، مفيش ملفات خارجية عشان تشتغل فورًا وأوفلاين) =====
 const SFX = (function() {
   let ctx = null;
-  let muted = localStorage.getItem('capo_sound_muted') === '1';
+  // التخزين المحلي مش مضمون: التطبيق بيتفتح كمان من file:// أو content://، والمتصفح ممكن يمنع
+  // تخزين الموقع. الوصول لـ localStorage ساعتها بيرمي استثناء وبيوقف الوحدة كلها معاه.
+  function readMuted() {
+    try { return localStorage.getItem('capo_sound_muted') === '1'; } catch (e) { return false; }
+  }
+  function saveMuted(v) {
+    try { localStorage.setItem('capo_sound_muted', v ? '1' : '0'); } catch (e) { /* يفضل في الذاكرة بس */ }
+  }
+  let muted = readMuted();
   function getCtx() {
     if (!ctx) {
       try { ctx = new (window.AudioContext || window.webkitAudioContext)(); }
@@ -64,7 +72,7 @@ const SFX = (function() {
     isMuted: () => muted,
     toggle: function() {
       muted = !muted;
-      localStorage.setItem('capo_sound_muted', muted ? '1' : '0');
+      saveMuted(muted);
       if (!muted) this.click();
       return muted;
     },
