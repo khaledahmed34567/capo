@@ -1,22 +1,22 @@
 /* ===== FONTS (خطوط العلامة الجديدة) ===== */
 @font-face {
   font-family: 'CapoHeading';
-  src: url('https://files.catbox.moe/236lzl.ttf') format('truetype');
+  src: url('fonts/236lzl.ttf') format('truetype');
   font-display: swap;
 }
 @font-face {
   font-family: 'CapoHeadingAlt';
-  src: url('https://files.catbox.moe/va4cz0.otf') format('opentype');
+  src: url('fonts/va4cz0.otf') format('opentype');
   font-display: swap;
 }
 @font-face {
   font-family: 'CapoBodyBold';
-  src: url('https://files.catbox.moe/uqr0yx.otf') format('opentype');
+  src: url('fonts/uqr0yx.otf') format('opentype');
   font-display: swap;
 }
 @font-face {
   font-family: 'CapoInput';
-  src: url('https://files.catbox.moe/zhyu9p.otf') format('opentype');
+  src: url('fonts/zhyu9p.otf') format('opentype');
   font-display: swap;
 }
 
