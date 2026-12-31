@@ -1,10 +1,14 @@
-# Capo
+<p align="center">
+  <img src="poster.png" alt="Capo: لعبة تحقيق وجريمة جماعية أونلاين بالعربي: غرف وجولات وتصويت وتقرير نهائي." width="100%">
+</p>
 
 <div dir="rtl">
 
-لعبة تحقيق وجريمة جماعية أونلاين بالعربي.
+# Capo
 
-**الموقع:** https://capo.qd.je
+<p align="center"><a href="https://capo.qd.je"><b>capo.qd.je</b></a></p>
+
+لعبة تحقيق وجريمة جماعية أونلاين بالعربي.
 
 ## المميزات
 
